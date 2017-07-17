@@ -1,10 +1,12 @@
 Remove all line breaks first 
 
+BUYLIST
 // get abu
-(abugames)(.+)(\d+.\d.)
+(price-card-buy-prices)(.+)(abu.games)(.+)(btn-shop-price)(.+)(\d+.\d{2})
 
 // get ck
-(cardkingdom)(.+)(\d+.\d+)
+(price-card-buy-prices)(.+)(cardkingdom)(.+)(btn-shop-price)(.+)(\d+.\d{2})
 
 // get cfb
-(channelfireball)(.+)(\d+.\d+)
+(price-card-buy-prices)(.+)(channelfireball)(.+)(btn-shop-price)(.+)(\d+.\d{2})
+
