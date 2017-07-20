@@ -1,0 +1,17 @@
+http://www.facetofacegames.com/buylist/magic_singles-masques_block-nemesis/45?filter%5B13%5D=&
+filter%5B393%5D=&
+filter%5B7%5D=&
+filter%5B11%5D=&
+filter%5B5%5D=&
+filter%5B9%5D=&
+filter%5B290%5D=&
+filter%5B6%5D=&
+filter%5B289%5D=&
+filter%5B10%5D=&
+filter%5B8%5D=&
+filter%5B418%5D=&
+sort_by_price=1&
+filtered=1&
+filter_by_stock=in-stock
+
+Block, Setname und ID ergeben den Link
