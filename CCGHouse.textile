@@ -1,0 +1,16 @@
+http://www.ccghouse.com/advanced_search?utf8=%E2%9C%93&
+search[fuzzy_search]=&
+search[tags_name_eq]=&
+search[sell_price_gte]=&
+search[sell_price_lte]=&
+search[buy_price_gte]=0.5&
+search[buy_price_lte]=50&
+search[in_stock]=0&
+buylist_mode=0&
+buylist_mode=1&
+search[category_ids_with_descendants][]=&
+search[category_ids_with_descendants][]=8&
+search[sort]=name&
+search[direction]=ascend&
+commit=Search&
+search[catalog_group_id_eq]=
